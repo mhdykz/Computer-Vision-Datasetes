@@ -15,7 +15,7 @@ This repository makes that resource available to researchers, students, and prac
 | File | Description |
 |---|---|
 | `Human YOLO detection Dataset.xlsx` | Main inventory of 92 human/person-related datasets and resources. Includes source links, available dataset-size information, status fields, scoring entries, and notes. |
-| `/Evaluation Criteria for Human Detection Datasets.xlsx` | Evaluation rubric with 10 criteria: 5 for image quality and 5 for annotation quality. |
+| `Evaluation Criteria for Human Detection Datasets.xlsx` | Evaluation rubric with 10 criteria: 5 for image quality and 5 for annotation quality. |
 
 ## Scope and coverage
 
